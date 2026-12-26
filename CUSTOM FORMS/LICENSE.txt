@@ -1,0 +1,25 @@
+Freeware License for the DXLogCustom custom forms
+
+Copyright (c) 2026 YO3HEX. All rights reserved.
+
+This license covers the custom form DLL files in this folder and its
+subfolders, called "the forms" below. The scripts in the SCRIPTS folder have
+their own license.
+
+1. You may use the forms free of charge, on as many computers as you like, at
+   home, at a club station or in a contest.
+
+2. You may copy the forms and give them to other people, as long as you do not
+   change the files, you include this license and you do not ask for money.
+
+3. You may not sell the forms, include them in a paid product, publish changed
+   versions of them or present them as your own work, unless you have written
+   permission from the author.
+
+4. The forms are provided "as is", without warranty of any kind, express or
+   implied. To the extent permitted by law, the author is not liable for any
+   damage or loss that comes from using them, including damage to radios,
+   amplifiers, rotators, antennas or other equipment, and lost contest data.
+
+Nothing in this license limits rights that you have by law and that cannot be
+excluded by agreement.
