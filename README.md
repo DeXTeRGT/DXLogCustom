@@ -1,4 +1,4 @@
-# DXLogCustom custom forms and scripts for DxLog Contest Logger
+# DXLogCustom - custom forms and scripts for DxLog Contest Logger
 
 This is a collection of custom forms and user scripts for DXLog.net, the contest logger. 
 I am YO3HEX / YP3X and I wrote them because I needed them in my own station and friends stations.
