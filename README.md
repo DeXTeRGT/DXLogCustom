@@ -1,44 +1,55 @@
 # DXLogCustom
 
-This is a collection of custom forms and user scripts for DXLog.net, the contest logger. I am YO3HEX and I wrote them because I needed them in my own station. I am sharing them here in the hope that other contesters will find them useful too.
+This is a collection of custom forms and user scripts for DXLog.net, the contest logger. 
+I am YO3HEX / YP3X and I wrote them because I needed them in my own station and friends stations.
+I am sharing them here in the hope that other contesters will find them useful too.
 
-A custom form is an extra window that opens inside DXLog and works together with it. A user script is a small command that you can assign to a key. You do not need to install all of them. Each one works on its own, so take only what you need.
+A custom form is an extra window that opens inside DXLog and works together with it. 
+A user script is a small command that you can assign to a key. You do not need to install all of them. Each one works on its own, so take only what you need.
 
 ## What is inside
 
 The folder CUSTOM FORMS has one folder for each form. In it you will find the DLL file and a separate readme that explains how to set up and use that form.
-
 The folder SCRIPTS has the user scripts, as source files that DXLog can load directly.
+Based on the spare time that I will have available, each custom form will receive also a short clip on how to use it and how to configure it and the link will be available inside the individual README of each custom form.
 
 ## The custom forms
 
 ### Bandmap
 
-A bandmap that uses DXLog's own spots. It can show VFO A and VFO B side by side, only the active VFO, or a horizontal map. There is one window for each radio. If you have a Yaesu FTDX10 and my spectrum adapter, it can also show the spectrum and the waterfall next to the calls.
+A bandmap that uses DXLog's own spots. It can show VFO A and VFO B side by side, only the active VFO, or a horizontal map. There is one window for each radio. 
+If you have a Yaesu FTDX10 and my spectrum adapter, it can also show the spectrum and the waterfall next to the calls.
 
 ### Check Partial
 
-Check partial and N+1 together in one window. You can use one window for each radio, or a single window that follows the radio in focus. It can also mark the calls that would be new multipliers.
+Check partial and N+1 together in one window. 
+You can use one window for each radio, or a single window that follows the radio in focus. It can also mark the calls that would be new multipliers.
 
 ### Operating Info
 
-Shows what each radio is doing at a glance: transmit or receive, run or search and pounce, mode and CW speed. You can also change the listening, the CW speed and a few other options from the same window.
+Shows what each radio is doing at a glance: transmit or receive, run or search and pounce, mode and CW speed. 
+You can also change the listening, the CW speed and a few other options from the same window.
 
 ### RBN Real Time Monitor
 
-Shows where your CQ is heard while you are running in CW, based on the Reverse Beacon Network. You can see how many skimmers hear you, from which regions and how strong your signal is. Please check the rules of your contest before you use it, because looking up your own spots may not be allowed in your category.
+Shows where your CQ is heard while you are running in CW, based on the Reverse Beacon Network. 
+You can see how many skimmers hear you, from which regions and how strong your signal is. 
+Please check the rules of your contest before you use it, because looking up your own spots may not be allowed in your category.
 
 ### Antenna Genius
 
-Controls an antenna switch compatible with the 4O3A Antenna Genius 8x2 over the network. It follows the band of each radio in DXLog. You can let the switch choose the antenna, or choose the transmit and receive antennas yourself.
+Controls an antenna switch compatible with the 4O3A Antenna Genius 8x2 over the network. 
+It follows the band of each radio in DXLog. You can let the switch choose the antenna, or choose the transmit and receive antennas yourself.
 
 ### Rotator Controller
 
-Controls up to four rotators, each in its own window with a compass that you can click. It supports controllers compatible with Yaesu GS-232 and Prosistel, over a serial port or the network, and IP-rotator over HTTP.
+Controls up to four rotators, each in its own window with a compass that you can click. 
+It supports controllers compatible with Yaesu GS-232 and Prosistel, over a serial port or the network, and IP-rotator over HTTP (experimental).
 
 ### ACOM 2000A Controller
 
-Controls up to two ACOM 2000A amplifiers, one for each radio, over a serial port. It can switch the amplifier on and off, change between standby and operate, and show power, readings and faults.
+Controls up to two ACOM 2000A amplifiers, one for each radio, over a serial port. 
+It can switch the amplifier on and off, change between standby and operate, and show power, readings and faults.
 
 ### PTT Audio Router
 
@@ -46,20 +57,23 @@ Changes what you hear in your headphones when you transmit, for SO2R stations wi
 
 ### Ulanzi D100H
 
-Lets you use the Ulanzi D100H dial with DXLog, by USB cable or Bluetooth. You do not need the Ulanzi Studio software.
+Lets you use the Ulanzi D100H dial with DXLog, by USB cable or Bluetooth. You do not need the Ulanzi Studio software or any other supplementary software installed.
 
 ## The scripts
 
-HoldToTalkPtt.cs turns a key into a push to talk button. The radio transmits while you hold the key and goes back to receive when you release it - more safer and more reliable than the original sample implementation.
+## HoldToTalkPtt.cs 
+  Turns a key into a push to talk button. The radio transmits while you hold the key and goes back to receive when you release it - more safer and more reliable than the original    sample implementation.
 
-ToggleActiveVfo.cs switches between VFO A and VFO B on your current radio. If you use two keyboards, each keyboard switches its own radio.
+## ToggleActiveVfo.cs 
+  Switches between VFO A and VFO B on your current radio. If you use two keyboards, each keyboard switches its own radio.
 
-OppositeRadioEnter.cs presses Enter on the other radio. It is for SO2R with two keyboards. With ESM on it sends the next message, and with ESM off it logs the QSO.
+## OppositeRadioEnter.cs 
+  Presses Enter on the other radio. It is for SO2R with two keyboards. With ESM on it sends the next message, and with ESM off it logs the QSO.
 
-OppositeRadioSendFKey.cs sends F1 on the other radio (or other F key), also for SO2R with two keyboards. If you want a different function key, you can change it in the file.
+## OppositeRadioSendFKey.cs 
+  Sends F1 on the other radio (or other F key), also for SO2R with two keyboards. If you want a different function key, you can change it in the file.
 
 ## What you need
-
 Some forms need extra hardware, such as an amplifier, a rotator or an antenna switch. The readme of each form tells you what is needed.
 
 ## How to install a custom form
