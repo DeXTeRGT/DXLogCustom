@@ -107,6 +107,12 @@ Please try everything at home before you use it in a contest, with your own radi
 
 If something does not work, or if you have an idea for an improvement, please open an issue on the GitHub page of this project. Tell me which form you use, your DXLog version and what you did before the problem appeared. If the form has written a log file, please attach it, but have a look inside first and remove anything you do not want to make public.
 
+## License
+
+The scripts are under the MIT License. You can use them, change them, share them and take them as samples for your own scripts. Please keep the copyright notice.
+The custom forms are freeware. You can use them free of any charge and share the unchanged files, but you may not sell them or publish changed versions.
+The full text is in the LICENSE.txt file in each of the two folders.
+
 ## Thanks
 
 Thank you to the DXLog team for a great contest logger and for making custom forms and scripts possible.
